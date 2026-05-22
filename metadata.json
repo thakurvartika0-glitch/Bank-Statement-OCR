@@ -1,0 +1,6 @@
+{
+  "name": "Bank Statement OCR Tool",
+  "description": "Extract all transactions from multi-page PDF or image bank statements into a clean CSV format ready for Google Sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
